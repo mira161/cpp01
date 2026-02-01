@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include "Zombie.hpp"
+
 int main( void ) {
 	Zombie* z= newZombie("heap");
 	randomChump("stack");

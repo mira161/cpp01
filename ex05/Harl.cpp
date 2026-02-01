@@ -40,7 +40,8 @@ void Harl::complain(std::string level)
         &Harl::info,
         &Harl::warning,
         &Harl::error
-    };
+    };//An array of 4 pointers to Harl member functions 
+    //store the addresses of my 4 complaint methods in this array 
     std::string levels[4] = {
         "DEBUG",
         "INFO",
@@ -59,3 +60,7 @@ void Harl::complain(std::string level)
     
     std::cout << "Unknown level: " << level << std::endl;
 }
+
+//Created a parallel array of level names
+//The complain() method finds the matching level and
+//calls the corresponding function using pointer syntax
